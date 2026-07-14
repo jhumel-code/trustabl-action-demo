@@ -26,7 +26,7 @@ export class AIClient {
       cwd: path.join(process.cwd(), 'agent'),
       model: "opus",
       allowedTools: [
-        "Task", "Glob", "Grep", "LS", "Read",
+        "Task", "Bash", "Glob", "Grep", "LS", "Read",
         "TodoWrite", "WebSearch", "mcp__email__search_inbox", "mcp__email__read_emails", "Skill"
       ],
       appendSystemPrompt: EMAIL_AGENT_PROMPT,
